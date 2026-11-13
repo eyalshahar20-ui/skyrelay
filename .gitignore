@@ -1,0 +1,16 @@
+# colcon / ROS 2 build output
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# PX4 flight logs and large sim output
+*.ulg
+*.bag
+*.mcap
+# Editor / OS
+.vscode/
+*.swp
+.DS_Store
